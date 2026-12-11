@@ -52,3 +52,8 @@ yarn-error.*
 *.ipa
 *.zip
 Thumbs.db
+
+# Generated test reports and tooling caches
+coverage/
+.cache/
+.eslintcache

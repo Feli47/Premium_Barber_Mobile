@@ -43,9 +43,20 @@ npm test
 ## Documentation
 
 - [Full Expo Go, reminders and calendar guide — Spanish](docs/Guia-Expo-Go.md).
-- [Version 1.5.1 changes — Spanish](CAMBIOS_1.5.1.md).
+- [Version 1.5.1 changes — Spanish](docs/changes/1.5.1.md).
 
 Reminders are local to the phone and update when the app syncs. Device permissions and native behavior should also be checked on a phone with Expo Go.
+
+## Project structure
+
+| Folder | Contents |
+| --- | --- |
+| `src/app/` | Screens and navigation routes. |
+| `src/` | API client, session, booking, calendar, reminders and shared UI. |
+| `assets/` | App icons and images. |
+| `tests/` | Automated tests. |
+| `tools/` | Local network setup assistant. |
+| `docs/` | Setup guide and release notes. |
 
 ## Author
 

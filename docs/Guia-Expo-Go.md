@@ -103,7 +103,7 @@ En la carpeta móvil ejecutá `npm start`. Podés escribir la IP sola o pegar la
 
 Al aceptar un nuevo acceso, la app retira los datos de la cuenta anterior antes de verificar la sesión. Si la conexión se corta durante esa verificación, muestra un mensaje y permite volver a iniciar sesión; no conserva turnos ni permisos de la cuenta anterior. Las recargas en segundo plano esperan a que termine esta comprobación.
 
-La corrección incluye 17 pruebas de sesión, además de las 51 pruebas existentes. El registro completo de cambios está en `CAMBIOS_1.5.1.md`. No requiere cambios en la API ni en SQL Server.
+La corrección incluye 17 pruebas de sesión, además de las 51 pruebas existentes. El registro completo de cambios está en [Cambios de la versión 1.5.1](changes/1.5.1.md). No requiere cambios en la API ni en SQL Server.
 
 ## Verificación
 
